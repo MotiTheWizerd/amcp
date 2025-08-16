@@ -1,0 +1,28 @@
+{
+  "dxt_version": "0.1",
+  "name": "mcp_cllient",
+  "display_name": "mcp_client",
+  "version": "1.0.0",
+  "description": "testing ",
+  "author": {
+    "name": "Moti\\"
+  },
+  "server": {
+    "type": "node",
+    "entry_point": "server/index.js",
+    "mcp_config": {
+      "command": "node",
+      "args": [
+        "${__dirname}/server/index.js"
+      ],
+      "env": {}
+    }
+  },
+  "tools": [
+    {
+      "name": "testomg tpp;s",
+      "description": "sad"
+    }
+  ],
+  "license": "MIT"
+}
